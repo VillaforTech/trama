@@ -33,19 +33,19 @@
     "zod": "^4.0.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.56.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
     "@types/express": "^5.0.0",
-    "@types/node": "^24.0.0",
-    "@types/react": "^19.0.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^5.0.0",
     "concurrently": "^9.0.0",
-    "electron": "^45.3.2",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
-    "esbuild": "^0.25.0",
-    "prettier": "^3.10.1",
-    "tsx": "^4.0.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
     "vite": "^7.0.0"
   },
   "overrides": {
